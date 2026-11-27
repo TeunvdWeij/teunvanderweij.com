@@ -15,7 +15,7 @@ TEMPLATE = """
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Teun van der Weij - AI Safety Researcher</title>
-    <meta name="description" content="Teun van der Weij is a Member of Technical Staff at Apollo Research in Zürich, leading the RL Dynamics project. He works on making AI systems safer.">
+    <meta name="description" content="Teun van der Weij is the project lead for RL dynamics at Apollo Research in Zürich. He works on making AI systems safer.">
     <meta name="google-site-verification" content="KtshQWrFQSLFPOdEvB1r3MBNc1-JydfiLaVAKEa2UmI">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="383ba7fe-f32b-4945-9eb5-0fb696ad49a0"></script>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -24,8 +24,8 @@ TEMPLATE = """
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="canonical" href="https://teunvanderweij.com/">
     <meta property="og:title" content="Teun van der Weij - AI Safety Researcher">
-    <meta property="og:description" content="Member of Technical Staff at Apollo Research in Zürich, leading the RL Dynamics project.">
-    <meta property="og:image" content="https://teunvanderweij.com/teun_apollo_2025.jpg">
+    <meta property="og:description" content="Project lead for RL dynamics at Apollo Research in Zürich.">
+    <meta property="og:image" content="https://teunvanderweij.com/teun_apollo_2026_wide.jpg?v=1080">
     <meta property="og:url" content="https://teunvanderweij.com/">
     <meta property="og:type" content="website">
     <style>

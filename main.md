@@ -2,20 +2,20 @@
 
 <div class="about">
   <div>
-    <p>I am a Member of Technical Staff at <a href="https://apolloresearch.ai/">Apollo Research</a> in Zürich, where I lead the RL Dynamics project. I care about effectively making the world a better place, and therefore I work on keeping AI systems safe.</p>
+    <p>I am the project lead for <a href="https://www.apolloresearch.ai/science/toward-a-science-of-rl-dynamics">RL dynamics</a> at <a href="https://apolloresearch.ai/">Apollo Research</a> in Zürich. I care about effectively making the world a better place, and therefore I work on keeping AI systems safe.</p>
     <p>I am also a board member at the <a href="https://enais.co">European Network for AI Safety</a> which I co-founded, and an advisor to <a href="https://safeainetherlands.org/">Safe AI Netherlands (SAIN)</a>.</p>
   </div>
-  <img src="teun_apollo_2025.jpg" alt="Portrait photo of Teun van der Weij, Member of Technical Staff at Apollo Research" width="180" height="180" loading="eager">
+  <img src="teun_apollo_2026_wide.jpg?v=1080" alt="Portrait photo of Teun van der Weij, project lead for RL dynamics at Apollo Research" width="180" height="180" loading="eager">
 </div>
 
 ## Work experience {#work-experience}
 
 <p class="subhead">Current</p>
 
-### Member of Technical Staff at Apollo Research
+### Project lead for RL dynamics at Apollo Research
 <p class="meta">June 2025 – Present · Zürich / London · <a href="https://apolloresearch.ai/">apolloresearch.ai ↗</a></p>
 
-I am the project lead for the RL Dynamics project, in which we study how undesired behaviors emerge during reinforcement learning. Before that, I predominantly worked on evaluating AI capabilities and propensities regarding scheming, and on AI control. I mostly work from Zürich.
+I am the project lead for RL dynamics, in which we study how undesired behaviors emerge during reinforcement learning. Before that, I predominantly worked on evaluating AI capabilities and propensities regarding scheming, and on AI control. I mostly work from Zürich.
 
 ### Advisor at Safe AI Netherlands (SAIN)
 <p class="meta">May 2026 – Present · Part-time · <a href="https://safeainetherlands.org/">safeainetherlands.org ↗</a></p>
@@ -121,6 +121,9 @@ My first project in AI safety. In some small experiments, we showed that GPT-4 h
 ## Essays {#essays}
 
 I have written some essays, here's a list.
+
+*   **Toward a science of RL dynamics**
+    Our vision for understanding how behaviours change during reinforcement learning. [Read on the Apollo Research website ↗](https://www.apolloresearch.ai/science/toward-a-science-of-rl-dynamics)
 
 *   **How to mitigate sandbagging**
     I outline when sandbagging is especially problematic based differences regarding three factors: fine-tuning access, data quality, and scorability. I also describe various sandbagging mitigations, so it's a good place to get project ideas. [Read on the Alignment Forum ↗](https://www.alignmentforum.org/posts/Qv5PkrJYAaiBuEJjB/how-to-mitigate-sandbagging-1)
